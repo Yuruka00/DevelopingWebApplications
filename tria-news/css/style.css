@@ -1,0 +1,412 @@
+:root {
+    --color1: #4199b6;
+    --color2: #296275;
+    --color3: #4199b6;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url(fonts/proximanova_regular.ttf) format('truetype');
+}
+
+html {
+    font-size: 19px;
+}
+
+body {
+    min-width: 420px;
+    background: #eee;
+    font-family: "Raleway", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+    transition: 0.2s linear;
+}
+
+.my-container {
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+
+/* Navbar--------------------------------------------------- */
+.navbar {
+    border-bottom: 1px solid gray;
+    background: #fff !important;
+    /*background: linear-gradient(45deg,  rgba(251,209,255,1) 1%,rgba(172,243,249,1) 67%);*/
+}
+
+.navbar-brand {
+    color: var(--color1);
+    font-weight: 600;
+}
+
+.navbar-brand:hover {
+    color: var(--color2);
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link::before {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    content: "";
+    width: 0;
+    height: 2px;
+    background: var(--color2);
+    transform: translateX(-50%);
+    transition: 0.3s ease-in-out;
+    visibility: hidden;
+}
+
+.nav-link:hover::before {
+    width: 100%;
+    visibility: visible;
+}
+
+.nav-link:hover {
+    color: var(--color1) !important;
+}
+
+.my-search-btn {
+    color: var(--color1);
+    border-color: var(--color2);
+}
+
+.my-search-btn:hover {
+    background: var(--color2);
+}
+
+.my-navbar-search {
+    max-width: 40%;
+}
+
+/* -------------------------------------------------------------- */
+
+
+/* Upper news */
+.my-upper-news {
+    background: #eee;
+}
+
+.my-card1 {
+    overflow: hidden;
+}
+
+.my-card1-img {
+    max-height: 300px;
+    object-fit: cover;
+    transition: 1s;
+    display: block;
+    -webkit-filter: brightness(70%);
+}
+
+.my-card1-img2 {
+    max-height: 250px;
+}
+
+.my-card1:hover img {
+    transform: scale(1.1);
+    -webkit-filter: brightness(55%);
+    -webkit-transition: all 1s ease;
+    -moz-transition: all 1s ease;
+    -o-transition: all 1s ease;
+    -ms-transition: all 1s ease;
+    transition: all 1s ease;
+}
+
+.my-card-img-overlay {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-img-overlay-inner {
+    margin-top: auto;
+}
+
+.my-card-title {
+    text-decoration: none;
+    color: #fff;
+}
+
+.my-card-title:hover {
+    color: #87c4d8;
+}
+
+
+.my-upper-text-block {
+    background: #fff;
+    border-radius: 15px;
+    font-size: 14px;
+
+}
+
+.my-upper-short-article {
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, rgba(255, 255, 255, 1) 80%, rgba(255, 255, 255, 0.05) 100%);
+
+}
+
+.my-sh-art-link:hover {
+    color: var(--color1);
+    font-size: 15px;
+}
+
+/* --------------------------------------------------------------- */
+
+/* Main news */
+.my-main-news {
+    background: #fff;
+}
+
+.my-card2 {
+    height: auto;
+    transition: all 0.4s ease-out;
+}
+
+.my-card2-text {
+    transition: all 0.3s ease-out;
+}
+
+.my-card2:hover {
+    box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.138);
+
+    .my-card2-text {
+        color: var(--color1);
+    }
+}
+
+.my-card3-text {
+    transition: all 0.3s ease-out;
+    mask-image: linear-gradient(180deg, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0.05) 100%);
+}
+
+.my-card3:hover {
+    .my-card3-text {
+        color: var(--color1) !important;
+    }
+}
+
+@media (min-width: 992px) {
+    .my-card2 {
+        height: 100%;
+    }
+}
+
+.my-card2-img {
+    max-height: 50%;
+    object-fit: cover;
+}
+
+.my-card3-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.my-card2-category {
+    font-size: 18px;
+    color: gray;
+    font-weight: 100;
+}
+
+.my-card2-text {
+    font-size: 20px;
+    color: #37404d;
+    overflow: hidden;
+}
+
+.my-card2-bottom-line {
+    font-size: 14px;
+}
+
+.my-card2-icon {
+    width: 22px;
+    height: 22px;
+}
+
+
+.my-wide-article {
+    background: #37404d;
+    color: #fff;
+}
+
+.my-card3 {
+    background: #37404d;
+}
+
+.my-list-group-item {
+    background: #37404d;
+}
+
+.my-list-group-item a {
+    font-size: 16px;
+    color: #fff;
+    background: #37404d;
+    transition: 0.3s ease-out;
+}
+
+.my-list-group-item a:hover {
+    color: var(--color1);
+}
+
+/* --------------------------------------------------------------- */
+
+/* Footer */
+.my-footer {
+    background: #37404d;
+    color: #fff;
+    font-size: 14px;
+}
+
+.my-footer-icon {
+    width: 25px;
+    height: 25px;
+}
+
+
+
+
+
+/* Article page */
+.my-art-date {
+    font-size: 14px;
+}
+
+.my-sm-txt {
+    font-size: 12px;
+    color: gray;
+}
+
+.my-sm2-txt {
+    font-size: 14px;
+    color: gray;
+}
+
+@media (min-width: 992px) {
+    .my-art-container {
+        width: 65%;
+    }
+}
+
+.my-gray {
+    color: gray;
+}
+
+.my-art-block-text {
+    color: gray;
+}
+
+
+
+/* About */
+.my-text {
+    font-size: 18px;
+}
+
+.my-gif {
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+}
+
+.my-gif img {
+    object-fit: cover;
+}
+
+
+
+/* Новые стили для фотоконкурса */
+
+.photo-comp-card {
+    overflow: hidden;
+    height: 25vw;
+    min-height: 250px;
+    max-height: 300px;
+}
+
+.photo-comp-sm-card {
+    height: 10vw;
+    min-height: 200px;
+}
+
+
+.photo-comp-card-img {
+    -webkit-filter: brightness(70%);
+    transition: all 0.5s ease-out;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-comp-card:hover {
+    box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.138);
+
+}
+
+.photo-comp-card:hover .photo-comp-card-img {
+    transform: scale(1.05);
+    -webkit-filter: brightness(55%);
+}
+
+.photo-comp-card-overlay-inner {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    color: white;
+}
+
+.comp-desc {
+    box-shadow: 0px 22px 70px -48px rgba(34, 60, 80, 0.2) inset;
+}
+
+/* Карточки участников */
+.participant-card {
+    background: rgba(65, 153, 182, 0.5)    ;
+}
+
+.participant_card_img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: all 0.2s ease-out;
+}
+.participant_card_img:hover {
+    box-shadow: 0px 0px 15px 0px rgba(34, 60, 80, 0.2);
+}
+
+.pci_clicked {
+    object-fit: contain;
+    box-shadow: none !important;
+    transform: scale(2);
+    z-index: 2;
+    cursor: zoom-out;
+    
+}
+
+.participant-card-comm {
+    font-size: 18px;
+}
+
+.active {
+    background: var(--bs-info) !important;
+    color: white !important;
+}
+
+@media(min-width: 768px) {
+
+    .photo-comp-sm-title {
+        font-size: 18px;
+    }
+    .participant_card_img {
+        height: 200px;
+    }
+}
+
